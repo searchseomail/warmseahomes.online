@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>Nieruchomości w Bułgarii — Przewodnik Kupującego 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+
+<link rel="alternate" hreflang="ru" href="https://palmcoastproperty.info" />
+<link rel="alternate" hreflang="en" href="https://sozopolrealty.info" />
+<link rel="alternate" hreflang="bg" href="https://nesebarhomes.online" />
+<link rel="alternate" hreflang="pl" href="https://warmseahomes.online" />
+    
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Style: Briefing ("The Global Dossier") */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-subtle: #c8c4b8;
+
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-tint: #eef4f6;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --sea-fill: #e3edf1;
+      --land-fill: #f6f4ec;
+      --mountain-stroke: #cfc9ba;
+
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Shared tokens */
+      --positive: #2b6e52;
+      --positive-bg: #ebf4ef;
+      --warning: #785008;
+      --warning-bg: #fdf6e6;
+      --focus: #1f4e5f;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.25rem, 1.4rem + 3.2vw, 3.75rem);
+      --headline-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.35rem);
+      --subhead-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.4rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .title {
+      font-size: var(--display-size);
+      line-height: 1.08;
+      max-width: 22ch;
+    }
+    .section-title {
+      font-size: var(--headline-size);
+      line-height: 1.15;
+    }
+    .subhead {
+      font-size: var(--subhead-size);
+      line-height: 1.25;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.45;
+      color: var(--secondary);
+      margin: var(--space-md) 0 0;
+      max-width: 62ch;
+    }
+    p {
+      margin: 0 0 var(--space-md);
+      max-width: 65ch;
+    }
+    p:last-child { margin-bottom: 0; }
+
+    /* Dossier bar & pill */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+
+    /* Quick navigation strip inside header */
+    .toc-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .toc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .toc-link:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .guide-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .section-header-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .section-deck {
+      font-weight: 500;
+      color: var(--secondary);
+      font-size: 1.0625rem;
+      max-width: 65ch;
+      margin: 0;
+    }
+
+    /* Figure cards & KPI grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-card .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+      line-height: 1.1;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+    .figure-card .kpi-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* Editorial two-column split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .split-equal {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Aside / methodology boxes */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+    }
+    .aside-box h3 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface);
+      margin-bottom: var(--space-sm);
+    }
+    .aside-box p, .aside-box li {
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+    .aside-box ul {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    /* Interactive controls */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .filter-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .filter-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .filter-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+    }
+    select, input[type="number"] {
+      font-family: inherit;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    select {
+      padding-right: var(--space-xl);
+    }
+    input[type="range"] {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+
+    /* Map + detail container */
+    .map-explorer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+    .map-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .map-svg-wrap {
+      width: 100%;
+      min-height: 300px;
+      background: var(--sea-fill);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .map-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .map-pin-btn {
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out);
+    }
+    .map-pin-btn:hover .pin-outer,
+    .map-pin-btn.is-selected .pin-outer {
+      stroke: var(--primary);
+      stroke-width: 2.5px;
+    }
+    .map-pin-btn.is-selected .pin-core {
+      fill: var(--primary-container);
+    }
+    .map-pin-label {
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      fill: var(--on-surface);
+      pointer-events: none;
+    }
+    .map-pin-btn.is-selected .map-pin-label {
+      font-weight: 700;
+      fill: var(--secondary);
+    }
+
+    .region-detail-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .tag-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.1875rem 0.5rem;
+      border-radius: var(--rounded);
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+    .price-kv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .price-kv {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .price-kv-label {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .price-kv-val {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.125rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    /* Region table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+    }
+    thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+      text-align: left;
+      padding: var(--space-md);
+      border-bottom: var(--section-rule);
+      background: var(--surface-container-low);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+      font-variant-numeric: tabular-nums;
+    }
+    tbody tr {
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    tbody tr:hover {
+      background: var(--surface-container);
+    }
+    tbody tr.is-selected {
+      background: var(--secondary-tint);
+    }
+    tbody tr:last-child td { border-bottom: none; }
+
+    /* Chart container */
+    .chart-container {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      height: 360px;
+    }
+
+    /* Calculator */
+    .calc-wrapper {
+      container-type: inline-size;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .calc-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    @container (max-width: 720px) {
+      .calc-layout { grid-template-columns: 1fr; }
+    }
+    .calc-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .slider-number-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 128px;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .calc-results {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .calc-hero-output {
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .calc-hero-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: clamp(2rem, 1.5rem + 1.5vw, 2.75rem);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .calc-breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      font-size: 0.9375rem;
+      padding: var(--space-xs) 0;
+      border-bottom: 1px dashed var(--outline-variant);
+    }
+    .calc-breakdown-row:last-child { border-bottom: none; }
+    .calc-breakdown-val {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .preset-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .preset-btn:hover { background: var(--surface-container-high); }
+
+    /* Stepper / Legal Timeline */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .step-tab {
+      text-align: left;
+      min-height: 44px;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      font-family: inherit;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .step-tab:hover { background: var(--surface-container); }
+    .step-tab.is-active {
+      background: var(--secondary-tint);
+      box-shadow: inset 0 3px 0 0 var(--secondary);
+      border-color: var(--secondary);
+    }
+    .step-tab-title {
+      font-weight: 700;
+      font-size: 0.875rem;
+      line-height: 1.3;
+    }
+    .step-detail-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    /* Checklist */
+    .checklist-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .checklist-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--positive);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .check-item-label {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background: var(--background);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item-label:hover { background: var(--surface-container); }
+    .check-item-label.is-checked {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+    }
+    .check-item-label input[type="checkbox"] {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      accent-color: var(--positive);
+      cursor: pointer;
+    }
+    .check-item-title {
+      font-weight: 600;
+      font-size: 0.9375rem;
+      display: block;
+    }
+    .check-item-desc {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* Buttons */
+    .btn-secondary {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .btn-secondary:hover { background: var(--surface-container); }
+
+    /* Collapsible details */
+    details.inline-disclosure {
+      background: var(--surface-container);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+    details.inline-disclosure summary {
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      color: var(--secondary);
+    }
+    details.inline-disclosure[open] summary {
+      margin-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+
+    /* Comparison cards */
+    .compare-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .compare-card.is-eu {
+      border-top: 4px solid var(--secondary);
+    }
+    .compare-card.is-non-eu {
+      border-top: 4px solid var(--data-2);
+    }
+    .compare-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      font-size: 0.9375rem;
+    }
+
+    /* Footer */
+    .guide-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    /* Reveal animation */
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 900px) {
+      .split-grid,
+      .split-equal,
+      .map-explorer-grid,
+      .step-detail-card {
+        grid-template-columns: 1fr;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md);
+        gap: var(--space-xl);
+      }
+      .slider-number-row {
+        grid-template-columns: 1fr;
+      }
+      .price-kv-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-block {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- OPENING HEADER -->
+    <header>
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">PRZEWODNIK KUPUJĄCEGO</span>
+          <span class="dossier-meta">BUŁGARIA · RYNEK MIESZKANIOWY · LISTOPAD 2026</span>
+        </div>
+        <span class="dossier-meta">MATERIAŁ WYŁĄCZNIE INFORMACYJNY</span>
+      </div>
+
+      <h1 class="title">Nieruchomości w Bułgarii: Ceny, Prawo i Praktyka Zakupu</h1>
+      <p class="standfirst">
+        Rzeczowy informator dla osób z Polski rozważających zakup mieszkania lub domu nad Morzem Czarnym, w dużych miastach lub w górach — od realnych stawek transakcyjnych po pułapki metrażowe, akty budowlane i koszty utrzymania w strefie euro.
+      </p>
+
+      <nav class="toc-strip" aria-label="Spis treści przewodnika">
+        <a class="toc-link" href="#sekcja-rynek"><span class="index-num">01</span> Rynek 2026</a>
+        <a class="toc-link" href="#sekcja-regiony"><span class="index-num">02</span> Regiony i ceny</a>
+        <a class="toc-link" href="#sekcja-kalkulator"><span class="index-num">03</span> Kalkulator kosztów</a>
+        <a class="toc-link" href="#sekcja-prawo"><span class="index-num">04</span> Procedura i due diligence</a>
+        <a class="toc-link" href="#sekcja-rezydencja"><span class="index-num">05</span> Pobyt i ziemia</a>
+        <a class="toc-link" href="#sekcja-praktyka"><span class="index-num">06</span> Wskazówki praktyczne</a>
+      </nav>
+    </header>
+
+    <!-- SECTION 01: MARKET LANDSCAPE -->
+    <section id="sekcja-rynek" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">01 · KONTEKST RYNKOWY</span>
+            <span class="dossier-meta">PO WEJŚCIU DO SCHENGEN I STREFY EURO</span>
+          </div>
+        </div>
+        <h2 class="section-title">Po fali spekulacyjnej kupujący szukają mieszkań całorocznych i niskiej taksy</h2>
+        <p class="section-deck">
+          Po przystąpieniu Bułgarii do strefy Schengen oraz strefy euro popyt na sezonowe studia wakacyjne wyraźnie ostygł, co zwiększyło selektywność nabywców.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <div class="figure-card">
+          <span class="kpi-label">Poziom cen i życia</span>
+          <span class="value">−10–15%</span>
+          <p class="kpi-note">Niższe ceny towarów i usług niż w zachodniej części Unii Europejskiej (według analiz porównawczych rynku).</p>
+        </div>
+        <div class="figure-card">
+          <span class="kpi-label">Koszty transakcji</span>
+          <span class="value">4–5%</span>
+          <p class="kpi-note">Typowy narzut przy zakupie (podatek gminny, notariusz i wpis); z pełną obsługą prawną w miastach 5–11%.</p>
+        </div>
+        <div class="figure-card">
+          <span class="kpi-label">Podatek roczny</span>
+          <span class="value">0,15–0,45%</span>
+          <p class="kpi-note">Roczny podatek od nieruchomości liczony od urzędowej wartości katastralnej, zwykle niższej od rynkowej.</p>
+        </div>
+        <div class="figure-card">
+          <span class="kpi-label">Rynek wtórny 2026</span>
+          <span class="value">−22% / −40%</span>
+          <p class="kpi-note">Szacowany spadek liczby transakcji w 2026 r. średnio w kraju (−22%) oraz w Słonecznym Brzegu (−40%).</p>
+        </div>
+      </div>
+
+      <div class="split-grid">
+        <div>
+          <p>
+            Przez ostatnią dekadę nadmorski rynek w Bułgarii napędzały zakupy inwestycyjne na lato oraz oczekiwanie na przyjęcie wspólnej waluty. W 2026 roku, gdy Bułgaria funkcjonuje już w strefie Schengen i w strefie euro, fala czysto spekulacyjnych zakupów „przed wejściem do euro” wygasła. Z obserwacji lokalnych pośredników wynika, że kupujący rzadziej akceptują zawyżone stawki na rynku wtórnym, dłużej porównują oferty i znacznie częściej odrzucają lokale o słabym standardzie.
+          </p>
+          <p>
+            Zmienił się także profil popytu. Zamiast typowych apartamentów wakacyjnych użytkowanych dwa miesiące w roku, nabywcy coraz częściej poszukują mieszkań całorocznych w miastach z pełną infrastrukturą (Burgas, Warna, Pomorie, Sofia) lub w kameralnych budynkach mieszkalnych bez wysokiej opłaty za utrzymanie części wspólnych. W segmencie budżetowym najwięcej zapytań dotyczy studiów do <strong>50 000 €</strong>, mieszkań jednosypialnianych w przedziale <strong>60 000–70 000 €</strong> oraz dwusypialnianych do <strong>100 000 €</strong>.
+          </p>
+        </div>
+        <aside class="aside-box">
+          <h3>Co oznacza zmiana cyklu dla kupującego</h3>
+          <ul>
+            <li><strong>Większa podaż w kurortach:</strong> w miejscowościach letniskowych czas sprzedaży wydłużył się, a dobrze wycenione, płynne lokale nadal znikają w 2–4 miesiące.</li>
+            <li><strong>Przewaga budynków całorocznych:</strong> mieszkania „bez taksy wsparcia” lub z niską stawką roczną (do 6–8 €/m²) utrzymują stabilniejsze zainteresowanie niż duże kompleksy hotelowe.</li>
+            <li><strong>Popyt miejski:</strong> stolica Sofia oraz nadmorskie ośrodki akademicko-portowe (Warna, Burgas) opierają się na popycie lokalnym, a nie wyłącznie turystycznym.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 02: REGIONS AND PRICES -->
+    <section id="sekcja-regiony" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">02 · GEOGRAFIA I STAWKI 2026</span>
+            <span class="dossier-meta">WYBRZEŻE, DUŻE MIASTA I GÓRY</span>
+          </div>
+        </div>
+        <h2 class="section-title">Rozpiętość cenowa: od 30 000 € za studio w kurorcie po 3 327 €/m² w centrum Warny</h2>
+        <p class="section-deck">
+          Wybierz lokalizację na mapie lub przefiltruj zestawienie według typu regionu, aby porównać realne ceny wejścia, charakter miejsca i sezonowość.
+        </p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="field-group">
+          <span class="field-label">Kategoria lokalizacji</span>
+          <div class="chip-group" role="group" aria-label="Filtruj regiony według typu">
+            <button type="button" class="filter-btn is-active" data-filter="all" onclick="setRegionFilter('all', this)">Wszystkie (11)</button>
+            <button type="button" class="filter-btn" data-filter="coast" onclick="setRegionFilter('coast', this)">Wybrzeże i kurorty</button>
+            <button type="button" class="filter-btn" data-filter="city" onclick="setRegionFilter('city', this)">Duże miasta</button>
+            <button type="button" class="filter-btn" data-filter="mountain" onclick="setRegionFilter('mountain', this)">Góry i wnętrze kraju</button>
+          </div>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="region-sort">Sortowanie tabeli</label>
+          <select id="region-sort" onchange="sortRegions(this.value)">
+            <option value="price-asc">Cena wejścia: od najniższej</option>
+            <option value="price-desc">Cena wejścia: od najwyższej</option>
+            <option value="name">Alfabetycznie (A–Ż)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Interactive Map + Selected Region Detail -->
+      <div class="map-explorer-grid">
+        <div class="map-card">
+          <div class="dossier-bar" style="margin-bottom: 0;">
+            <span class="dossier-meta">SCHEMAT GEOGRAFICZNY BUŁGARII · KLIKNIJ PUNKT</span>
+            <span class="dossier-meta">MORZE CZARNE &amp; PASMA GÓRSKIE</span>
+          </div>
+          <div class="map-svg-wrap">
+            <svg viewBox="0 0 640 420" role="img" aria-label="Interaktywna mapa schematyczna regionów nieruchomości w Bułgarii">
+              <!-- Sea label -->
+              <text x="546" y="180" font-family="Geist Mono, monospace" font-size="11" fill="var(--secondary)" opacity="0.7" transform="rotate(-90 546 180)">MORZE CZARNE</text>
+              <text x="275" y="34" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)" opacity="0.75">DUNAJ (GRANICA PŁN.)</text>
+
+              <!-- Bulgaria territory polygon (proportional lat/lon projection) -->
+              <path d="M 70,40 L 130,58 L 215,65 L 260,74 L 335,48 L 440,29 L 545,76 L 552,95 L 522,128 L 496,153 L 490,185 L 484,212 L 460,233 L 482,244 L 494,275 L 506,290 L 440,325 L 360,336 L 280,368 L 215,360 L 125,355 L 95,295 L 84,230 L 65,165 Z"
+                    fill="var(--land-fill)" stroke="var(--outline)" stroke-width="1.5" stroke-linejoin="round" />
+
+              <!-- Subtle mountain range schematics -->
+              <path d="M 110,192 Q 245,180 390,198" fill="none" stroke="var(--mountain-stroke)" stroke-width="2" stroke-dasharray="5 4" />
+              <text x="220" y="176" font-family="Geist Mono, monospace" font-size="9" fill="var(--on-surface-variant)" opacity="0.8">STARA PLANINA</text>
+              <path d="M 122,265 Q 155,285 182,315" fill="none" stroke="var(--mountain-stroke)" stroke-width="2" stroke-dasharray="3 3" />
+              <text x="108" y="334" font-family="Geist Mono, monospace" font-size="9" fill="var(--on-surface-variant)" opacity="0.8">RIŁA / PIRYN</text>
+              <path d="M 215,318 Q 290,332 355,320" fill="none" stroke="var(--mountain-stroke)" stroke-width="2" stroke-dasharray="4 3" />
+              <text x="255" y="346" font-family="Geist Mono, monospace" font-size="9" fill="var(--on-surface-variant)" opacity="0.8">RODOPY</text>
+
+              <!-- Interactive City / Resort Pins -->
+              <g id="map-pins-layer"></g>
+            </svg>
+          </div>
+          <p class="kpi-note" style="font-size: 0.8125rem; color: var(--on-surface-variant); margin: 0;">
+            Mapa ma charakter schematyczny i pokazuje proporcjonalne położenie kluczowych ośrodków miejskich, kurortów nadmorskich oraz pasm górskich.
+          </p>
+        </div>
+
+        <div class="region-detail-panel" id="region-detail-panel" aria-live="polite">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Comparative Chart + Table -->
+      <div class="figure-card" style="padding: var(--space-lg);">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-meta">PORÓWNANIE PROGÓW CENOWYCH (2026) · MINIMALNE STAWKI WEJŚCIA W EUR</span>
+          </div>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-sm);">Minimalne ceny mieszkań typu studio i 2-pokojowych w wybranych ośrodkach</h3>
+        <div class="chart-container">
+          <canvas id="pricesChart" aria-label="Wykres porównawczy minimalnych cen studiów i mieszkań dwupokojowych w Bułgarii w euro"></canvas>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table aria-label="Zestawienie cen nieruchomości w wybranych miastach i kurortach Bułgarii">
+          <thead>
+            <tr>
+              <th>Lokalizacja</th>
+              <th>Typ</th>
+              <th>Studio / m²</th>
+              <th>2-pokojowe</th>
+              <th>3-pokojowe / większe</th>
+              <th>Charakterystyka</th>
+            </tr>
+          </thead>
+          <tbody id="regions-table-body">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 03: COST CALCULATOR -->
+    <section id="sekcja-kalkulator" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">03 · KALKULATOR BUDŻETU</span>
+            <span class="dossier-meta">KOSZT ZAKUPU I UTRZYMANIA ROCZNEGO</span>
+          </div>
+        </div>
+        <h2 class="section-title">Ile realnie kosztuje zakup i rok utrzymania mieszkania</h2>
+        <p class="section-deck">
+          Cena ofertowa to dopiero punkt wyjścia. Do budżetu trzeba doliczyć 4–5% opłat transakcyjnych oraz zdecydować, czy kupujesz w budynku bez taksy, czy w kompleksie z basenem.
+        </p>
+      </div>
+
+      <div class="calc-wrapper">
+        <div class="preset-row" style="margin-bottom: var(--space-lg);">
+          <span class="field-label">Scenariusze bazowe:</span>
+          <button type="button" class="preset-btn" onclick="applyCalcPreset(45000, 38, 12, 3.0)">Studio w kurorcie · 45 000 €</button>
+          <button type="button" class="preset-btn" onclick="applyCalcPreset(80000, 62, 0, 3.0)">Mieszkanie w Burgas (bez taksy) · 80 000 €</button>
+          <button type="button" class="preset-btn" onclick="applyCalcPreset(120000, 82, 8, 3.0)">Apartament nadmorski · 120 000 €</button>
+        </div>
+
+        <div class="calc-layout">
+          <div class="calc-inputs">
+            <div class="field-group">
+              <label class="field-label" for="calc-price-num">Cena nieruchomości (EUR)</label>
+              <div class="slider-number-row">
+                <input type="range" id="calc-price-slider" min="25000" max="350000" step="1000" value="65000" oninput="syncPriceFromSlider(this.value)">
+                <input type="number" id="calc-price-num" min="10000" max="1500000" step="1000" value="65000" oninput="syncPriceFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-area-num">Powierzchnia całkowita w akcie (m²)</label>
+              <div class="slider-number-row">
+                <input type="range" id="calc-area-slider" min="25" max="200" step="1" value="55" oninput="syncAreaFromSlider(this.value)">
+                <input type="number" id="calc-area-num" min="15" max="500" step="1" value="55" oninput="syncAreaFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="split-equal">
+              <div class="field-group">
+                <label class="field-label" for="calc-tax-rate">Podatek gminny od zakupu</label>
+                <select id="calc-tax-rate" onchange="updateCalculator()">
+                  <option value="2.5">2,5% (niższa stawka gminna)</option>
+                  <option value="3.0" selected>3,0% (typowa stawka, np. Burgas/kurorty)</option>
+                  <option value="3.5">3,5% (górny próg gminny)</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="calc-notary-mode">Zakres obsługi prawnej</label>
+                <select id="calc-notary-mode" onchange="updateCalculator()">
+                  <option value="standard" selected>Standardowy (notariusz + wpis ~1,6% + 300 €)</option>
+                  <option value="extended">Rozszerzony (niezależny prawnik + tłumaczenia ~2,5% + 300 €)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-fee-num">Roczna taksa wsparcia w kompleksie (€/m²/rok — 0 dla bloku mieszkalnego)</label>
+              <div class="slider-number-row">
+                <input type="range" id="calc-fee-slider" min="0" max="16" step="0.5" value="8" oninput="syncFeeFromSlider(this.value)">
+                <input type="number" id="calc-fee-num" min="0" max="30" step="0.5" value="8" oninput="syncFeeFromNumber(this.value)">
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-output">
+              <span class="field-label">Szacowany budżet całkowity na start</span>
+              <div class="calc-hero-val" id="out-total-start">68 290 €</div>
+              <p class="kpi-note" id="out-total-note" style="margin-top: var(--space-xs);">W tym ok. 3 290 € kosztów okołotransakcyjnych (5,1% ceny).</p>
+            </div>
+
+            <div>
+              <div class="calc-breakdown-row">
+                <span>Podatek od przeniesienia własności (<span id="out-tax-pct">3,0%</span>)</span>
+                <span class="calc-breakdown-val" id="out-tax-eur">1 950 €</span>
+              </div>
+              <div class="calc-breakdown-row">
+                <span>Notariusz, wpis do rejestru (0,1%) i obsługa</span>
+                <span class="calc-breakdown-val" id="out-notary-eur">1 040 €</span>
+              </div>
+              <div class="calc-breakdown-row">
+                <span>Rejestracja posprzedażowa (BULSTAT, gmina)</span>
+                <span class="calc-breakdown-val" id="out-reg-eur">300 €</span>
+              </div>
+            </div>
+
+            <div style="padding-top: var(--space-sm); border-top: 1.5px solid var(--outline);">
+              <span class="field-label">Szacowane stałe koszty roczne</span>
+              <div class="calc-breakdown-row" style="margin-top: var(--space-xs);">
+                <span>Taksa wsparcia (<span id="out-area-display">55</span> m² × <span id="out-fee-display">8</span> €)</span>
+                <span class="calc-breakdown-val" id="out-fee-annual">440 € / rok</span>
+              </div>
+              <div class="calc-breakdown-row">
+                <span>Roczny podatek od nieruchomości (orientacyjnie)</span>
+                <span class="calc-breakdown-val" id="out-prop-tax">~50–120 € / rok</span>
+              </div>
+              <div class="calc-breakdown-row">
+                <span>Realna powierzchnia użytkowa netto (szac. −15%)</span>
+                <span class="calc-breakdown-val" id="out-net-area">~47 m²</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: LEGAL PROCESS & DUE DILIGENCE -->
+    <section id="sekcja-prawo" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">04 · PROCEDURA PRAWNA</span>
+            <span class="dossier-meta">5 ETAPÓW ZAKUPU I AUDYT PRAWNY</span>
+          </div>
+        </div>
+        <h2 class="section-title">Jak przebiega transakcja u bułgarskiego notariusza — i co sprawdzić przed wpłatą</h2>
+        <p class="section-deck">
+          Przeniesienie własności następuje w formie aktu notarialnego i wymaga wpisu do bułgarskiego rejestru sądowego. Zobacz każdy krok oraz odhacz kluczowe punkty weryfikacji.
+        </p>
+      </div>
+
+      <!-- 5-Step Interactive Walkthrough -->
+      <div class="steps-grid" role="tablist" aria-label="Etapy zakupu nieruchomości w Bułgarii">
+        <button type="button" class="step-tab is-active" role="tab" aria-selected="true" onclick="selectLegalStep(0, this)">
+          <span class="index-num">ETAP 01</span>
+          <span class="step-tab-title">Audyt prawny (Due Diligence)</span>
+        </button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" onclick="selectLegalStep(1, this)">
+          <span class="index-num">ETAP 02</span>
+          <span class="step-tab-title">Rezerwacja i umowa przedwstępna</span>
+        </button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" onclick="selectLegalStep(2, this)">
+          <span class="index-num">ETAP 03</span>
+          <span class="step-tab-title">Kompletowanie dokumentów</span>
+        </button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" onclick="selectLegalStep(3, this)">
+          <span class="index-num">ETAP 04</span>
+          <span class="step-tab-title">Akt Notarialny i płatność</span>
+        </button>
+        <button type="button" class="step-tab" role="tab" aria-selected="false" onclick="selectLegalStep(4, this)">
+          <span class="index-num">ETAP 05</span>
+          <span class="step-tab-title">Rejestr, BULSTAT i gmina</span>
+        </button>
+      </div>
+
+      <div class="step-detail-card" id="legal-step-detail" aria-live="polite">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Primary market Act 14 / 15 / 16 disclosure -->
+      <details class="inline-disclosure">
+        <summary>Rynek pierwotny (od dewelopera): czym różni się Akt 14, Akt 15 i Akt 16?</summary>
+        <div class="split-equal" style="padding-top: var(--space-sm);">
+          <div>
+            <p>
+              W Bułgarii proces odbioru budynku dzieli się na trzy etapy urzędowe. <strong>Akt 14</strong> potwierdza ukończenie konstrukcji nośnej budynku (stan surowy zamknięty). <strong>Akt 15</strong> to protokół odbioru robót budowlanych podpisany między inwestorem a wykonawcą. Dopiero <strong>Akt 16</strong> jest formalnym pozwoleniem na użytkowanie budynku jako obiektu mieszkalnego.
+            </p>
+          </div>
+          <div>
+            <p>
+              Na rynku pierwotnym często stosuje się płatność etapową, na przykład: <strong>40%</strong> przy umowie, <strong>30%</strong> po Akcie 14, <strong>20%</strong> po Akcie 15 oraz ostatnie <strong>10%</strong> po uzyskaniu Aktu 16. W umowie z deweloperem należy jednoznacznie zapisać terminy odbioru, kary umowne za opóźnienia oraz informację, czy podana cena zawiera podatek VAT.
+            </p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Interactive Due Diligence Checklist (persisted via notebookAppApi) -->
+      <div class="checklist-card">
+        <div class="checklist-header">
+          <div>
+            <span class="field-label">INTERAKTYWNA LISTA KONTROLNA KUPUJĄCEGO</span>
+            <h3 class="subhead" style="margin-top: 2px;">Weryfikacja przed podpisaniem umowy przedwstępnej</h3>
+          </div>
+          <div style="display: flex; align-items: center; gap: var(--space-md);">
+            <span class="index-num" id="checklist-progress-label">0 / 7 sprawdzone</span>
+            <button type="button" class="btn-secondary" id="checklist-reset-btn" onclick="resetChecklist(this)">Wyczyść listę</button>
+          </div>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="checklist-progress-bar"></div>
+        </div>
+        <ul class="check-list" id="due-diligence-list">
+          <!-- Populated dynamically -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 05: RESIDENCY, LAND OWNERSHIP & FINANCING -->
+    <section id="sekcja-rezydencja" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">05 · POBYT, ZIEMIA I FINANSOWANIE</span>
+            <span class="dossier-meta">STATUS OBYWATELA POLSKI (UE) VS KRAJE TRZECIE</span>
+          </div>
+        </div>
+        <h2 class="section-title">Prawo własności ziemi, zasady pobytu i realia kredytowania</h2>
+        <p class="section-deck">
+          W źródłach rynkowych często mieszają się przepisy dla obywateli UE i osób spoza Unii. Jako obywatel Polski korzystasz z zasad unijnych, choć zakup domu z działką wymaga uwagi.
+        </p>
+      </div>
+
+      <div class="split-equal">
+        <article class="compare-card is-eu">
+          <span class="tag-chip">Obywatele Polski i UE</span>
+          <h3 class="subhead">Swoboda zakupu mieszkań i pobytu</h3>
+          <ul class="compare-list">
+            <li><strong>Zakup apartamentu lub mieszkania:</strong> brak jakichkolwiek barier — do podpisania aktu notarialnego wystarczy ważny paszport lub dowód osobisty oraz spełnienie wymogów formalnych notariusza.</li>
+            <li><strong>Pobyt i zamieszkanie:</strong> dzięki członkostwu Polski i Bułgarii w UE oraz strefie Schengen pobyty do 90 dni odbywają się bez formalności; przy dłuższym pobycie wystarcza prosta rejestracja pobytu obywatela UE w urzędzie migracyjnym.</li>
+            <li><strong>Domy i grunty:</strong> obywatele UE podlegają zasadom traktatowym, jednak przy zakupie działek rolnych lub leśnych nadal mogą obowiązywać szczególne wymogi lokalne — przed zakupem domu z dużą działką warto zweryfikować status gruntu (<em>UPI</em> / grunt rolny) u niezależnego prawnika.</li>
+          </ul>
+        </article>
+
+        <article class="compare-card is-non-eu">
+          <span class="tag-chip">Kontekst: obywatele spoza UE</span>
+          <h3 class="subhead">Ograniczenia gruntowe i ścieżki wizowe</h3>
+          <ul class="compare-list">
+            <li><strong>Zakaz zakupu ziemi na osobę fizyczną:</strong> osoby spoza UE mogą kupić lokal bez gruntu, ale aby nabyć dom z działką, muszą założyć bułgarską spółkę (koszt rejestracji ok. 300 € + firmowe konto bankowe 300–400 €, czas ok. 3–4 tygodnie).</li>
+            <li><strong>Brak automatycznej rezydencji:</strong> sam zakup mieszkania nie daje obywatelom państw trzecich automatycznego prawa pobytu (konieczna jest wiza D i odrębna podstawa prawna).</li>
+            <li><strong>Podstawy pobytu poza UE:</strong> programy dla emerytów z udokumentowanym świadczeniem albo wyższe progi inwestycyjne w nieruchomości (w analizowanych źródłach wskazywano poziom równowartości 600 000 BGN dla wybranych ścieżek inwestycyjnych).</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="aside-box">
+        <h3>Kredyt hipoteczny czy raty u dewelopera?</h3>
+        <p>
+          Bułgarskie banki udzielają kredytów hipotecznych przede wszystkim obywatelom Bułgarii oraz rezydentom UE osiągającym udokumentowane dochody na miejscu — uzyskanie klasycznej hipoteki przez nierezydenta bywa w praktyce bardzo trudne. Z tego powodu na rynku pierwotnym powszechną alternatywą są <strong>raty deweloperskie</strong> (standardowo rozkładane na 1–3 lata, a w wybranych projektach nawet do 10 lat), oparte na harmonogramie wpłat bezpośrednio u inwestora.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 06: PRACTICAL INSIGHTS -->
+    <section id="sekcja-praktyka" class="guide-section reveal-block">
+      <div class="section-header-block">
+        <div class="dossier-bar">
+          <div class="dossier-bar-left">
+            <span class="dossier-pill">06 · PRAKTYKA I NIUANSE</span>
+            <span class="dossier-meta">Z OBSERWACJI RYNKU I RELACJI MIESZKAŃCÓW</span>
+          </div>
+        </div>
+        <h2 class="section-title">Sześć szczegółów, które decydują o komforcie po zakupie</h2>
+        <p class="section-deck">
+          W praktyce bułgarskiego rynku o wygodzie życia i kosztach przesądzają detale rzadko eksponowane w skróconych ofertach.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 01</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Metraż całkowity vs netto</h3>
+          <p class="kpi-note">
+            W Bułgarii podawana powierzchnia całkowita obejmuje także grubość ścian zewnętrznych, taras oraz procentowy udział w klatce schodowej i windzie. Wnętrze użytkowe jest zwykle o 10–20% mniejsze (np. 36,4 m² w dokumentach = ok. 32 m² netto; 48 m² = 42 m² netto).
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 02</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Taryfa prądu (bitow tok)</h3>
+          <p class="kpi-note">
+            Przed zakupem upewnij się, że mieszkanie ma indywidualny licznik i taryfę dla gospodarstw domowych (<em>bitow tok</em>), a nie droższą taryfę przemysłową lub budowlaną spotykaną w budynkach bez Aktu 16.
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 03</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Status: Apartament czy Atelier</h3>
+          <p class="kpi-note">
+            Część lokali w kurortach ma w dokumentach status pracowni (<em>atelier</em>), a nie lokalu mieszkalnego. Może to wpływać na stawkę podatku lokalnego, taryfę mediów lub procedurę zameldowania.
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 04</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Ekspozycja na słońce i zima</h3>
+          <p class="kpi-note">
+            Na wybrzeżu zimy są łagodne, ale mieszkania bez ogrzewania centralnego wymagają klimatyzatorów z funkcją grzania. Lokale ze słońcem popołudniowym zimą nagrzewają się naturalnie, choć latem potrzebują wydajnej klimatyzacji.
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 05</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Taksa wsparcia przez cały rok</h3>
+          <p class="kpi-note">
+            Opłata w kompleksach (6–15 €/m² rocznie) pokrywa basen, ochronę, oświetlenie i zieleń — płacisz ją niezależnie od tego, ile tygodni spędzasz w kraju. Jeśli planujesz pobyt całoroczny, sprawdź zwykłe domy miejskie bez taksy.
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="index-num">WSKAZÓWKA 06</span>
+          <h3 class="subhead" style="font-size: 1.1rem;">Urządzanie małych przestrzeni</h3>
+          <p class="kpi-note">
+            W kompaktowych lokalach (35–50 m²) kluczowa jest zabudowa meblowa pod sam sufit, łóżka ze schowkiem oraz sprzęt AGD i akcesoria kupowane lokalnie — bułgarska sieć sklepów budowlanych i meblowych pozwala urządzić lokal bez transportu z zagranicy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / SOURCES -->
+    <footer class="guide-footer">
+      <div>
+        <strong>Nota metodologiczna i źródła danych:</strong> Opracowanie ma charakter wyłącznie informacyjno-edukacyjny i nie stanowi oferty handlowej, porady prawnej ani zachęty inwestycyjnej. Przedstawione przedziały cenowe, koszty okołotransakcyjne, opłaty roczne oraz obserwacje rynkowe na 2026 rok zostały zestawione na podstawie danych i analiz publikowanych przez portale oraz kanały branżowe: Realting.com, BolgarskiyDom (zestawienie cen 2026), Premier Realty Master, Bulgarian Properties, a także relacji wideo kupujących i ekspertów rynku z kanałów „Bołgarski Dziennik” oraz „ivanovbolgaria”.
+      </div>
+      <div>
+        Aktualizacja: listopad 2026 r. · Przed podpisaniem jakichkolwiek dokumentów i przekazaniem zadatku każdą nieruchomość należy zweryfikować indywidualnie u niezależnego bułgarskiego prawnika i notariusza.
+      </div>
+    </footer>
+
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    // =========================================================================
+    // 1. DATA DEFINITIONS (strictly grounded in source materials)
+    // =========================================================================
+    const REGIONS_DATA = [
+      {
+        id: `sunny-beach`,
+        name: `Słoneczny Brzeg`,
+        category: `coast`,
+        categoryLabel: `Kurort nadmorski`,
+        x: 478, y: 205, lx: 410, ly: 193,
+        entryPrice: 30000,
+        studioRange: `od 30 000 € (800–2 000 €/m²)`,
+        twoRoomRange: `od 45 000 €`,
+        threeRoomRange: `od 60 000–110 000 €`,
+        houseRange: `od 150 000 €`,
+        taksaNote: `Zwykle 8–15 €/m²/rok w dużych kompleksach`,
+        summary: `Największy i najbardziej tętniący życiem kurort Bułgarii z szerokimi piaszczystymi plażami i gęstą infrastrukturą turystyczną. Najniższy próg wejścia na wybrzeżu, ale wysoka sezonowość i duże nasycenie rynku wtórnego.`
+      },
+      {
+        id: `rawda`,
+        name: `Rawda`,
+        category: `coast`,
+        categoryLabel: `Kurort kameralny`,
+        x: 468, y: 218, lx: 392, ly: 221,
+        entryPrice: 30000,
+        studioRange: `od 30 000–45 000 €`,
+        twoRoomRange: `od 48 000–65 000 €`,
+        threeRoomRange: `od 68 500–150 000 €`,
+        houseRange: `od 200 000 €`,
+        taksaNote: `Dostępne budynki mieszkalne bez taksy oraz kompleksy`,
+        summary: `Spokojna miejscowość w sąsiedztwie Nesebyru, ceniona przez rodziny i osoby pracujące zdalnie szukające życia nad morzem bez zgiełku wielkiego kurortu.`
+      },
+      {
+        id: `sveti-vlas`,
+        name: `Święty Włas`,
+        category: `coast`,
+        categoryLabel: `Kurort rodzinny`,
+        x: 492, y: 198, lx: 504, ly: 196,
+        entryPrice: 31000,
+        studioRange: `od 31 000–55 000 €`,
+        twoRoomRange: `od 51 500–65 000 €`,
+        threeRoomRange: `od 67 500–150 000 €`,
+        houseRange: `od 200 000 €`,
+        taksaNote: `Najczęściej 6–12 €/m²/rok`,
+        summary: `Położony u podnóża gór Stara Planina tuż przy morzu. Znany z czystych plaż, spokojniejszej atmosfery, mariny jachtowej i nowoczesnych osiedli wybieranych przez rodziny oraz emerytów.`
+      },
+      {
+        id: `nesebyr`,
+        name: `Nesebyr`,
+        category: `coast`,
+        categoryLabel: `Miasto historyczne i nadmorskie`,
+        x: 483, y: 213, lx: 504, ly: 215,
+        entryPrice: 32000,
+        studioRange: `od 32 000 €`,
+        twoRoomRange: `od 45 000 €`,
+        threeRoomRange: `od 85 000 €`,
+        houseRange: `ograniczona podaż`,
+        taksaNote: `Mieszany: nowe bloki bez taksy (np. kw. Czerno More) i kompleksy`,
+        summary: `Jeden z najcenniejszych historycznie ośrodków nad Morzem Czarnym. Zabytkowe stare miasto sąsiaduje z nową częścią miejską odpowiednią do zamieszkania przez cały rok.`
+      },
+      {
+        id: `pomorie`,
+        name: `Pomorie`,
+        category: `coast`,
+        categoryLabel: `Miasto uzdrowiskowe`,
+        x: 474, y: 229, lx: 504, ly: 233,
+        entryPrice: 38000,
+        studioRange: `od 38 000–55 000 €`,
+        twoRoomRange: `od 47 000–78 000 €`,
+        threeRoomRange: `od 85 000–160 000 €`,
+        houseRange: `od 200 000 €`,
+        taksaNote: `Dużo zwykłych bloków bez taksy wsparcia`,
+        summary: `Całoroczne miasto nadmorskie słynące ze słonego jeziora (limanu) i błot borowinowych. Bardzo popularne wśród osób planujących stałą przeprowadzkę lub dłuższe pobyty zdrowotne.`
+      },
+      {
+        id: `burgas`,
+        name: `Burgas (i Sarafowo)`,
+        category: `city`,
+        categoryLabel: `Duże miasto nadmorskie`,
+        x: 454, y: 235, lx: 384, ly: 245,
+        entryPrice: 40000,
+        studioRange: `od 40 000–60 000 € (Sarafowo od 36 000 €)`,
+        twoRoomRange: `od 80 000 € (ok. 2 000 €/m²)`,
+        threeRoomRange: `od 100 000 € (ok. 1 807 €/m²)`,
+        houseRange: `od 80 000–270 000 €`,
+        taksaNote: `Zwykłe budownictwo miejskie bez taksy kurortowej`,
+        summary: `Główne miasto południowego wybrzeża z lotniskiem międzynarodowym, szpitalami, szkołami i całorocznym rynkiem pracy. Dzielnica Sarafowo łączy bliskość plaży z miejską infrastrukturą.`
+      },
+      {
+        id: `sozopol`,
+        name: `Sozopol`,
+        category: `coast`,
+        categoryLabel: `Kurort południowy`,
+        x: 482, y: 248, lx: 504, ly: 253,
+        entryPrice: 41000,
+        studioRange: `od 41 000–55 000 €`,
+        twoRoomRange: `od 67 500–80 000 €`,
+        threeRoomRange: `od 100 500–230 000 €`,
+        houseRange: `od 300 000 €`,
+        taksaNote: `Kompleksy wakacyjne i kameralne domy`,
+        summary: `Malownicze miasto na południe od Burgas z zabytkową drewnianą architekturą i piaszczystymi zatokami. Wyższe stawki wejścia niż na Słonecznym Brzegu, wysoka atrakcyjność turystyczna.`
+      },
+      {
+        id: `warna`,
+        name: `Warna`,
+        category: `city`,
+        categoryLabel: `Metropolia nadmorska`,
+        x: 496, y: 153, lx: 508, ly: 151,
+        entryPrice: 50000,
+        studioRange: `od 50 000–70 000 € (centrum ok. 3 327 €/m²)`,
+        twoRoomRange: `od 100 000 €`,
+        threeRoomRange: `od 200 000–270 000 €`,
+        houseRange: `od 90 000–300 000 €`,
+        taksaNote: `Standardowo budynki miejskie bez taksy`,
+        summary: `Morska stolica Bułgarii i trzecie co do wielkości miasto kraju. Łączy funkcje portu, ośrodka akademickiego i zaplecza dla północnych kurortów (Złote Piaski, Bałczik, Kranewo).`
+      },
+      {
+        id: `plovdiv`,
+        name: `Płowdiw`,
+        category: `city`,
+        categoryLabel: `Centrum kulturalno-gospodarcze`,
+        x: 239, y: 274, lx: 250, ly: 271,
+        entryPrice: 55000,
+        studioRange: `mieszkania od 55 000 €`,
+        twoRoomRange: `wg lokalizacji miejskiej`,
+        threeRoomRange: `wg dzielnicy`,
+        houseRange: `od 85 000 € (okolice wyższe)`,
+        taksaNote: `Budownictwo miejskie bez taksy kurortowej`,
+        summary: `Drugie najważniejsze miasto w Bułgarii, istotny węzeł przemysłowy i kulturalny w głębi kraju. Stabilny rynek mieszkaniowy bez sezonowych wahań charakterystycznych dla wybrzeża.`
+      },
+      {
+        id: `sofia`,
+        name: `Sofia`,
+        category: `city`,
+        categoryLabel: `Stolica kraju`,
+        x: 123, y: 211, lx: 136, ly: 207,
+        entryPrice: 65000,
+        studioRange: `mieszkania od 65 000 € (centrum 1 200–3 300 €/m²)`,
+        twoRoomRange: `wg dzielnicy stołecznej`,
+        threeRoomRange: `wg standardu i metra`,
+        houseRange: `od 100 000 € (podmiejskie i Witosza znacznie drożej)`,
+        taksaNote: `Wspólnoty miejskie bez opłat kurortowych`,
+        summary: `Najbardziej rozwinięte infrastrukturalnie miasto w Bułgarii z największym rynkiem pracy, uczelniami i połączeniami lotniczymi z całą Europą.`
+      },
+      {
+        id: `bansko`,
+        name: `Bansko / Borowec (Góry)`,
+        category: `mountain`,
+        categoryLabel: `Kurorty górskie i wsie`,
+        x: 137, y: 304, lx: 150, ly: 302,
+        entryPrice: 37000,
+        studioRange: `apartamenty górskie i domy wiejskie od ok. 37 000–52 000 €`,
+        twoRoomRange: `zależnie od dystansu do wyciągów`,
+        threeRoomRange: `apartamenty rodzinne i szeregowe`,
+        houseRange: `domy wiejskie od 37 000 € (do remontu taniej) do 395 000 € (wille SPA)`,
+        taksaNote: `Ważna odległość do kolejki gondolowej oraz koszty ogrzewania`,
+        summary: `Główne ośrodki narciarskie w pasmach Piryn (Bansko) i Riła (Borowec), gdzie pokrywa śnieżna utrzymuje się nawet do 150 dni w roku. Przyciągają także miłośników trekkingu, uzdrowisk (Welingrad) i spokojnej wsi.`
+      }
+    ];
+
+    const LEGAL_STEPS = [
+      {
+        num: `ETAP 01`,
+        title: `Wybór lokalu i audyt prawny (Due Diligence)`,
+        duration: `ok. 3–7 dni`,
+        summary: `Zanim wpłacisz jakiekolwiek pieniądze, niezależny prawnik powinien sprawdzić pięć podstawowych kwestii w rejestrach publicznych oraz u zarządcy budynku.`,
+        bullets: [
+          `Weryfikacja aktualnego właściciela w bułgarskim rejestrze nieruchomości.`,
+          `Sprawdzenie braku obciążeń: hipotek, zajęć komorniczych, roszczeń i sporów sądowych.`,
+          `Potwierdzenie obecności Aktu 16 (pozwolenia na użytkowanie) dla budynków oddanych do użytku.`,
+          `Weryfikacja braku zaległości za wodę, prąd, odpady oraz taksę wsparcia.`
+        ],
+        tip: `Nigdy nie wpłacaj zadatku przed sprawdzeniem wypisu z rejestru obciążeń i statusu prawnego budynku.`
+      },
+      {
+        num: `ETAP 02`,
+        title: `Rezerwacja i umowa przedwstępna`,
+        duration: `1–5 dni na decyzję`,
+        summary: `Po akceptacji stanu prawnego nieruchomość zdejmuje się z rynku poprzez wpłatę depozytu rezerwacyjnego (zwykle 2 000–3 000 €) i podpisanie umowy przedwstępnej.`,
+        bullets: [
+          `Zadatek przy umowie przedwstępnej wynosi zazwyczaj ok. 10% ceny zakupu.`,
+          `Umowa określa cenę końcową, termin zawarcia aktu notarialnego oraz wyposażenie pozostające w lokalu.`,
+          `Przy zakupie od dewelopera w budowie ustala się harmonogram rat (np. 40% / 30% / 20% / 10%).`
+        ],
+        tip: `W umowie przedwstępnej należy precyzyjnie wpisać podział kosztów oraz skutki odstąpienia którejkolwiek ze stron.`
+      },
+      {
+        num: `ETAP 03`,
+        title: `Przygotowanie pakietu dokumentów sprzedającego`,
+        duration: `ok. 5–30 dni`,
+        summary: `W okresie między umową przedwstępną a wizytą u notariusza strona sprzedająca gromadzi komplet urzędowych zaświadczeń wymaganych do transakcji.`,
+        bullets: [
+          `Zaświadczenie o wartości podatkowej (katastralnej) wydane przez gminę.`,
+          `Aktualny szkic / wypis ze służby katastralnej (geodezji).`,
+          `Dotychczasowy akt notarialny sprzedającego oraz deklaracja o stanie cywilnym.`,
+          `Zaświadczenia o braku zaległości podatkowych, obciążeń sądowych i długów w kompleksie.`
+        ],
+        tip: `Od kupującego z Polski wymagany jest ważny dokument tożsamości (paszport/dowód) lub poświadczone pełnomocnictwo przy transakcji zdalnej.`
+      },
+      {
+        num: `ETAP 04`,
+        title: `Podpisanie Aktu Notarialnego i rozliczenie`,
+        duration: `1 dzień (wizyta u notariusza)`,
+        summary: `Finalizacja odbywa się przed miejscowym notariuszem właściwym dla położenia nieruchomości — osobiście (z tłumaczem przysięgłym, jeśli nie znasz języka) lub przez pełnomocnika.`,
+        bullets: [
+          `Notariusz odczytuje treść aktu notarialnego i weryfikuje tożsamość oraz dokumenty stron.`,
+          `Następuje pełne rozliczenie ceny zakupu (przelewem bankowym) oraz uiszczenie podatku gminnego i taks notarialnych.`,
+          `Przekazanie kluczy i spisanie liczników mediów (prąd, woda) do przepisania umów.`
+        ],
+        tip: `Podatek od przeniesienia własności (2,5–3,5%) oraz opłaty notarialne opłaca się w dniu podpisania aktu.`
+      },
+      {
+        num: `ETAP 05`,
+        title: `Wpis do rejestru (7 dni), BULSTAT i gmina`,
+        duration: `7 dni (własność) + do 2 miesięcy (gmina)`,
+        summary: `Samo podpisanie aktu w kancelarii to przedostatni krok — prawo własności przechodzi formalnie w momencie wpisu do sądowego Rejestru Nieruchomości.`,
+        bullets: [
+          `Rejestracja aktu notarialnego w Agencji Wpisów trwa zazwyczaj do 7 dni roboczych (często 4 dni).`,
+          `Uzyskanie wpisu i numeru w rejestrze BULSTAT (obowiązkowe przy zakupie przez cudzoziemców).`,
+          `Zgłoszenie nieruchomości w gminnym urzędzie podatkowym w terminie do 2 miesięcy od nabycia.`
+        ],
+        tip: `Po otrzymaniu zarejestrowanego aktu pamiętaj o przepisaniu liczników prądu i wody oraz poinformowaniu zarządcy wspólnoty.`
+      }
+    ];
+
+    const DUE_DILIGENCE_ITEMS = [
+      {
+        id: `dd-owner`,
+        title: `Wypis z rejestru właścicieli i brak obciążeń`,
+        desc: `Potwierdzenie w Służbie Wpisów, że sprzedający jest jedynym właścicielem i brak hipotek lub zajęć.`
+      },
+      {
+        id: `dd-act16`,
+        title: `Potwierdzenie Aktu 16 (pozwolenia na użytkowanie)`,
+        desc: `Bez Aktu 16 budynek jest formalnie placem budowy — grozi to taryfą budowlaną za prąd.`
+      },
+      {
+        id: `dd-status`,
+        title: `Status prawny lokalu: „Apartament” vs „Atelier”`,
+        desc: `Sprawdzenie w akcie notarialnym, czy lokal ma status mieszkalny, a nie pracowni/biura.`
+      },
+      {
+        id: `dd-power`,
+        title: `Oddzielna partyda i taryfa bytowa za prąd (bitow tok)`,
+        desc: `Weryfikacja indywidualnego licznika i stawki dla gospodarstw domowych.`
+      },
+      {
+        id: `dd-area`,
+        title: `Podział metrażu: powierzchnia czysta vs części wspólne`,
+        desc: `Sprawdzenie, ile metrów w lokalu stanowi realna powierzchnia użytkowa bez klatki schodowej.`
+      },
+      {
+        id: `dd-debts`,
+        title: `Brak zaległości w taksie wsparcia i podatku gminnym`,
+        desc: `Pisemne lub oficjalne potwierdzenie zarządcy oraz zaświadczenie podatkowe sprzedającego.`
+      },
+      {
+        id: `dd-taksa`,
+        title: `Wysokość i warunki rocznej taksy wsparcia`,
+        desc: `Sprawdzenie umowy z firmą zarządzającą lub regulaminu wspólnoty mieszkaniowej.`
+      }
+    ];
+
+    // =========================================================================
+    // 2. STATE & PERSISTENCE (notebookAppApi)
+    // =========================================================================
+    let currentFilter = `all`;
+    let currentSort = `price-asc`;
+    let selectedRegionId = `sunny-beach`;
+    let selectedLegalStep = 0;
+    let checkedItems = {};
+    let pricesChartInstance = null;
+
+    function getCssToken(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    async function savePersistedState() {
+      const statePayload = {
+        selectedRegionId: selectedRegionId,
+        selectedLegalStep: selectedLegalStep,
+        checkedItems: checkedItems,
+        calcPrice: Number(document.getElementById(`calc-price-num`)?.value || 65000),
+        calcArea: Number(document.getElementById(`calc-area-num`)?.value || 55),
+        calcFee: Number(document.getElementById(`calc-fee-num`)?.value || 8),
+        calcTaxRate: document.getElementById(`calc-tax-rate`)?.value || `3.0`,
+        calcNotaryMode: document.getElementById(`calc-notary-mode`)?.value || `standard`
+      };
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(statePayload);
+        }
+      } catch (e) {
+        // Safe fallback when previewed outside host
+      }
+    }
+
+    async function loadPersistedState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const state = await window.notebookAppApi.getAppState();
+          if (state) {
+            if (state.selectedRegionId) selectedRegionId = state.selectedRegionId;
+            if (typeof state.selectedLegalStep === `number`) selectedLegalStep = state.selectedLegalStep;
+            if (state.checkedItems && typeof state.checkedItems === `object`) checkedItems = state.checkedItems;
+
+            const priceEl = document.getElementById(`calc-price-num`);
+            const priceSlider = document.getElementById(`calc-price-slider`);
+            if (state.calcPrice && priceEl && priceSlider) {
+              priceEl.value = state.calcPrice;
+              priceSlider.value = state.calcPrice;
+            }
+            const areaEl = document.getElementById(`calc-area-num`);
+            const areaSlider = document.getElementById(`calc-area-slider`);
+            if (state.calcArea && areaEl && areaSlider) {
+              areaEl.value = state.calcArea;
+              areaSlider.value = state.calcArea;
+            }
+            const feeEl = document.getElementById(`calc-fee-num`);
+            const feeSlider = document.getElementById(`calc-fee-slider`);
+            if (typeof state.calcFee === `number` && feeEl && feeSlider) {
+              feeEl.value = state.calcFee;
+              feeSlider.value = state.calcFee;
+            }
+            const taxSel = document.getElementById(`calc-tax-rate`);
+            if (state.calcTaxRate && taxSel) taxSel.value = state.calcTaxRate;
+            const notarySel = document.getElementById(`calc-notary-mode`);
+            if (state.calcNotaryMode && notarySel) notarySel.value = state.calcNotaryMode;
+          }
+        }
+      } catch (e) {
+        // Ignore outside host
+      }
+    }
+
+    // =========================================================================
+    // 3. REGION EXPLORER, SVG MAP & CHART.JS
+    // =========================================================================
+    function formatEuro(num) {
+      return Math.round(num).toLocaleString(`pl-PL`) + ` €`;
+    }
+
+    function getFilteredSortedRegions() {
+      let list = REGIONS_DATA.filter(r => currentFilter === `all` || r.category === currentFilter);
+      if (currentSort === `price-asc`) {
+        list = [...list].sort((a, b) => a.entryPrice - b.entryPrice);
+      } else if (currentSort === `price-desc`) {
+        list = [...list].sort((a, b) => b.entryPrice - a.entryPrice);
+      } else if (currentSort === `name`) {
+        list = [...list].sort((a, b) => a.name.localeCompare(b.name, `pl`));
+      }
+      return list;
+    }
+
+    function renderMapPins() {
+      const layer = document.getElementById(`map-pins-layer`);
+      if (!layer) return;
+      const visibleIds = new Set(getFilteredSortedRegions().map(r => r.id));
+
+      layer.innerHTML = REGIONS_DATA.map(r => {
+        const isSel = r.id === selectedRegionId;
+        const isVis = visibleIds.has(r.id);
+        const opacity = isVis ? `1` : `0.28`;
+        const coreColor = isSel ? `var(--primary-container)` : `var(--secondary)`;
+        const ringColor = isSel ? `var(--primary)` : `var(--surface-container-low)`;
+
+        return `
+          <g class="map-pin-btn ${isSel ? `is-selected` : ``}"
+             style="opacity: ${opacity};"
+             tabindex="0"
+             role="button"
+             aria-label="Wybierz region ${r.name}"
+             onclick="selectRegion('${r.id}')"
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectRegion('${r.id}');}">
+            <line x1="${r.x}" y1="${r.y}" x2="${r.lx}" y2="${r.ly}" stroke="var(--on-surface-variant)" stroke-width="0.8" opacity="0.65" />
+            <circle class="pin-outer" cx="${r.x}" cy="${r.y}" r="${isSel ? 8 : 6}" fill="${ringColor}" stroke="var(--outline)" stroke-width="1.5" />
+            <circle class="pin-core" cx="${r.x}" cy="${r.y}" r="${isSel ? 4.5 : 3.5}" fill="${coreColor}" />
+            <text class="map-pin-label" x="${r.lx}" y="${r.ly + 4}" text-anchor="${r.lx < r.x ? `end` : `start`}">${r.name}</text>
+          </g>
+        `;
+      }).join(``);
+    }
+
+    function renderRegionDetail() {
+      const panel = document.getElementById(`region-detail-panel`);
+      if (!panel) return;
+      const r = REGIONS_DATA.find(item => item.id === selectedRegionId) || REGIONS_DATA[0];
+
+      panel.innerHTML = `
+        <div style="display: flex; justify-content: space-between; align-items: start; gap: var(--space-sm); flex-wrap: wrap;">
+          <div>
+            <span class="tag-chip">${r.categoryLabel}</span>
+            <h3 class="section-title" style="font-size: 1.75rem; margin-top: var(--space-xs);">${r.name}</h3>
+          </div>
+          <span class="index-num">OD ${formatEuro(r.entryPrice)}</span>
+        </div>
+        <p style="font-size: 0.95rem; margin: 0;">${r.summary}</p>
+        <div class="price-kv-grid">
+          <div class="price-kv">
+            <span class="price-kv-label">STUDIO / WEJŚCIE</span>
+            <span class="price-kv-val">${r.studioRange}</span>
+          </div>
+          <div class="price-kv">
+            <span class="price-kv-label">2-POKOJOWE (1 SYP.)</span>
+            <span class="price-kv-val">${r.twoRoomRange}</span>
+          </div>
+          <div class="price-kv">
+            <span class="price-kv-label">3-POKOJOWE (2 SYP.)</span>
+            <span class="price-kv-val">${r.threeRoomRange}</span>
+          </div>
+          <div class="price-kv">
+            <span class="price-kv-label">DOMY I WILLE</span>
+            <span class="price-kv-val">${r.houseRange}</span>
+          </div>
+        </div>
+        <div class="aside-box" style="padding: var(--space-sm) var(--space-md);">
+          <span class="field-label" style="display: block; margin-bottom: 2px;">Utrzymanie i taksa</span>
+          <span style="font-size: 0.9rem; font-weight: 500;">${r.taksaNote}</span>
+        </div>
+      `;
+    }
+
+    function renderRegionsTable() {
+      const tbody = document.getElementById(`regions-table-body`);
+      if (!tbody) return;
+      const list = getFilteredSortedRegions();
+      tbody.innerHTML = list.map(r => {
+        const isSel = r.id === selectedRegionId;
+        return `
+          <tr class="${isSel ? `is-selected` : ``}" onclick="selectRegion('${r.id}')">
+            <td><strong>${r.name}</strong></td>
+            <td><span class="tag-chip">${r.categoryLabel}</span></td>
+            <td>${r.studioRange}</td>
+            <td>${r.twoRoomRange}</td>
+            <td>${r.threeRoomRange}</td>
+            <td style="font-size: 0.875rem; color: var(--on-surface-variant); max-width: 32ch;">${r.taksaNote}</td>
+          </tr>
+        `;
+      }).join(``);
+    }
+
+    function renderPricesChart() {
+      const canvas = document.getElementById(`pricesChart`);
+      if (!canvas || typeof Chart === `undefined`) return;
+
+      const chartData = [
+        { name: `Słoneczny Brzeg`, studio: 30000, twoRoom: 45000 },
+        { name: `Rawda`, studio: 30000, twoRoom: 48000 },
+        { name: `Święty Włas`, studio: 31000, twoRoom: 51500 },
+        { name: `Nesebyr`, studio: 32000, twoRoom: 45000 },
+        { name: `Pomorie`, studio: 38000, twoRoom: 47000 },
+        { name: `Burgas`, studio: 40000, twoRoom: 80000 },
+        { name: `Sozopol`, studio: 41000, twoRoom: 67500 },
+        { name: `Warna`, studio: 50000, twoRoom: 100000 },
+        { name: `Sofia`, studio: 65000, twoRoom: 95000 }
+      ];
+
+      const c1 = getCssToken(`--data-1`);
+      const c2 = getCssToken(`--data-2`);
+      const gridColor = getCssToken(`--outline-variant`);
+      const textColor = getCssToken(`--on-surface-variant`);
+      const labelFont = getCssToken(`--font-label`);
+
+      if (pricesChartInstance) {
+        pricesChartInstance.destroy();
+      }
+
+      pricesChartInstance = new Chart(canvas, {
+        type: `bar`,
+        data: {
+          labels: chartData.map(d => d.name),
+          datasets: [
+            {
+              label: `Studio / próg wejścia (od €)`,
+              data: chartData.map(d => d.studio),
+              backgroundColor: c1,
+              borderRadius: 3
+            },
+            {
+              label: `2-pokojowe / 1 sypialnia (od €)`,
+              data: chartData.map(d => d.twoRoom),
+              backgroundColor: c2,
+              borderRadius: 3
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: `top`,
+              align: `start`,
+              labels: {
+                color: textColor,
+                font: { family: labelFont, size: 12 }
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: function(ctx) {
+                  return `${ctx.dataset.label}: ${Number(ctx.raw).toLocaleString(`pl-PL`)} €`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: textColor, font: { family: labelFont, size: 11 } }
+            },
+            y: {
+              beginAtZero: true,
+              grid: { color: gridColor },
+              ticks: {
+                color: textColor,
+                font: { family: labelFont, size: 11 },
+                callback: function(v) { return (v / 1000) + ` tys. €`; }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function setRegionFilter(filterVal, btnEl) {
+      currentFilter = filterVal;
+      document.querySelectorAll(`.filter-btn`).forEach(btn => btn.classList.remove(`is-active`));
+      if (btnEl) btnEl.classList.add(`is-active`);
+      const visible = getFilteredSortedRegions();
+      if (visible.length > 0 && !visible.some(r => r.id === selectedRegionId)) {
+        selectedRegionId = visible[0].id;
+      }
+      renderMapPins();
+      renderRegionDetail();
+      renderRegionsTable();
+    }
+
+    function sortRegions(sortVal) {
+      currentSort = sortVal;
+      renderRegionsTable();
+    }
+
+    function selectRegion(id) {
+      selectedRegionId = id;
+      renderMapPins();
+      renderRegionDetail();
+      renderRegionsTable();
+      savePersistedState();
+    }
+
+    // =========================================================================
+    // 4. COST CALCULATOR (Dedicated handlers for slider/number pairs)
+    // =========================================================================
+    function syncPriceFromSlider(val) {
+      const numEl = document.getElementById(`calc-price-num`);
+      if (numEl) numEl.value = val;
+      updateCalculator();
+    }
+    function syncPriceFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-price-slider`);
+      const clamped = Math.min(350000, Math.max(25000, Number(val) || 25000));
+      if (sliderEl) sliderEl.value = clamped;
+      updateCalculator();
+    }
+
+    function syncAreaFromSlider(val) {
+      const numEl = document.getElementById(`calc-area-num`);
+      if (numEl) numEl.value = val;
+      updateCalculator();
+    }
+    function syncAreaFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-area-slider`);
+      const clamped = Math.min(200, Math.max(25, Number(val) || 25));
+      if (sliderEl) sliderEl.value = clamped;
+      updateCalculator();
+    }
+
+    function syncFeeFromSlider(val) {
+      const numEl = document.getElementById(`calc-fee-num`);
+      if (numEl) numEl.value = val;
+      updateCalculator();
+    }
+    function syncFeeFromNumber(val) {
+      const sliderEl = document.getElementById(`calc-fee-slider`);
+      const clamped = Math.min(16, Math.max(0, Number(val) || 0));
+      if (sliderEl) sliderEl.value = clamped;
+      updateCalculator();
+    }
+
+    function applyCalcPreset(price, area, fee, taxRate) {
+      const pNum = document.getElementById(`calc-price-num`);
+      const pSld = document.getElementById(`calc-price-slider`);
+      const aNum = document.getElementById(`calc-area-num`);
+      const aSld = document.getElementById(`calc-area-slider`);
+      const fNum = document.getElementById(`calc-fee-num`);
+      const fSld = document.getElementById(`calc-fee-slider`);
+      const tSel = document.getElementById(`calc-tax-rate`);
+
+      if (pNum && pSld) { pNum.value = price; pSld.value = Math.min(350000, price); }
+      if (aNum && aSld) { aNum.value = area; aSld.value = Math.min(200, area); }
+      if (fNum && fSld) { fNum.value = fee; fSld.value = Math.min(16, fee); }
+      if (tSel) { tSel.value = taxRate.toFixed(1); }
+
+      updateCalculator();
+    }
+
+    function updateCalculator() {
+      const price = Math.max(0, Number(document.getElementById(`calc-price-num`)?.value || 0));
+      const area = Math.max(0, Number(document.getElementById(`calc-area-num`)?.value || 0));
+      const feeRate = Math.max(0, Number(document.getElementById(`calc-fee-num`)?.value || 0));
+      const taxPct = Number(document.getElementById(`calc-tax-rate`)?.value || 3.0);
+      const notaryMode = document.getElementById(`calc-notary-mode`)?.value || `standard`;
+
+      const taxCost = price * (taxPct / 100);
+      const notaryPct = notaryMode === `extended` ? 0.025 : 0.016;
+      const notaryCost = price * notaryPct;
+      const regCost = 300;
+      const totalFees = taxCost + notaryCost + regCost;
+      const totalStart = price + totalFees;
+      const feesPct = price > 0 ? ((totalFees / price) * 100).toFixed(1).replace(`.`, `,`) : `0,0`;
+
+      const annualFee = area * feeRate;
+      const netArea = Math.round(area * 0.85);
+      // Cadastral value is typically significantly lower than market value; 0.15%-0.45% of ~50-65% market value
+      const estTaxLow = Math.max(25, Math.round(price * 0.5 * 0.0015));
+      const estTaxHigh = Math.max(45, Math.round(price * 0.65 * 0.0035));
+
+      const setTxt = (id, txt) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = txt;
+      };
+
+      setTxt(`out-total-start`, formatEuro(totalStart));
+      setTxt(`out-total-note`, `W tym ok. ${formatEuro(totalFees)} kosztów okołotransakcyjnych (${feesPct}% ceny zakupu).`);
+      setTxt(`out-tax-pct`, taxPct.toFixed(1).replace(`.`, `,`) + `%`);
+      setTxt(`out-tax-eur`, formatEuro(taxCost));
+      setTxt(`out-notary-eur`, formatEuro(notaryCost));
+      setTxt(`out-reg-eur`, formatEuro(regCost));
+      setTxt(`out-area-display`, area.toString());
+      setTxt(`out-fee-display`, feeRate.toString().replace(`.`, `,`));
+      setTxt(`out-fee-annual`, annualFee === 0 ? `0 € (brak taksy)` : `${formatEuro(annualFee)} / rok`);
+      setTxt(`out-prop-tax`, `~${estTaxLow}–${estTaxHigh} € / rok`);
+      setTxt(`out-net-area`, `~${netArea} m²`);
+
+      savePersistedState();
+    }
+
+    // =========================================================================
+    // 5. LEGAL STEPPER & DUE DILIGENCE CHECKLIST
+    // =========================================================================
+    function renderLegalStep() {
+      const container = document.getElementById(`legal-step-detail`);
+      if (!container) return;
+      const step = LEGAL_STEPS[selectedLegalStep] || LEGAL_STEPS[0];
+
+      document.querySelectorAll(`.step-tab`).forEach((tab, idx) => {
+        const active = idx === selectedLegalStep;
+        tab.classList.toggle(`is-active`, active);
+        tab.setAttribute(`aria-selected`, active ? `true` : `false`);
+      });
+
+      container.innerHTML = `
+        <div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+            <span class="dossier-pill">${step.num}</span>
+            <span class="dossier-meta">CZAS TRWANIA: ${step.duration}</span>
+          </div>
+          <h3 class="subhead" style="margin-bottom: var(--space-sm);">${step.title}</h3>
+          <p>${step.summary}</p>
+          <ul style="margin: var(--space-sm) 0 0; padding-left: var(--space-lg); display: flex; flex-direction: column; gap: var(--space-xs);">
+            ${step.bullets.map(b => `<li>${b}</li>`).join(``)}
+          </ul>
+        </div>
+        <aside class="aside-box">
+          <h3>Kluczowa uwaga</h3>
+          <p style="margin: 0;">${step.tip}</p>
+        </aside>
+      `;
+    }
+
+    function selectLegalStep(index, btnEl) {
+      selectedLegalStep = index;
+      renderLegalStep();
+      savePersistedState();
+    }
+
+    function renderChecklist() {
+      const listEl = document.getElementById(`due-diligence-list`);
+      if (!listEl) return;
+
+      listEl.innerHTML = DUE_DILIGENCE_ITEMS.map(item => {
+        const isChecked = Boolean(checkedItems[item.id]);
+        return `
+          <li>
+            <label class="check-item-label ${isChecked ? `is-checked` : ``}">
+              <input type="checkbox" ${isChecked ? `checked` : ``} onchange="toggleChecklistItem('${item.id}', this.checked)">
+              <span>
+                <span class="check-item-title">${item.title}</span>
+                <span class="check-item-desc">${item.desc}</span>
+              </span>
+            </label>
+          </li>
+        `;
+      }).join(``);
+
+      const total = DUE_DILIGENCE_ITEMS.length;
+      const done = DUE_DILIGENCE_ITEMS.filter(i => checkedItems[i.id]).length;
+      const pct = Math.round((done / total) * 100);
+
+      const labelEl = document.getElementById(`checklist-progress-label`);
+      if (labelEl) labelEl.textContent = `${done} / ${total} sprawdzone`;
+      const barEl = document.getElementById(`checklist-progress-bar`);
+      if (barEl) barEl.style.width = `${pct}%`;
+    }
+
+    function toggleChecklistItem(id, isChecked) {
+      checkedItems[id] = isChecked;
+      const resetBtn = document.getElementById(`checklist-reset-btn`);
+      if (resetBtn) {
+        resetBtn.dataset.armed = `false`;
+        resetBtn.textContent = `Wyczyść listę`;
+      }
+      renderChecklist();
+      savePersistedState();
+    }
+
+    function resetChecklist(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Kliknij ponownie, aby wyczyścić`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `Wyczyść listę`;
+      checkedItems = {};
+      renderChecklist();
+      savePersistedState();
+    }
+
+    // =========================================================================
+    // 6. SCROLL REVEAL & INITIALIZATION
+    // =========================================================================
+    function initScrollReveal() {
+      const blocks = document.querySelectorAll(`.reveal-block`);
+      if (!(`IntersectionObserver` in window)) {
+        blocks.forEach(b => b.classList.add(`is-visible`));
+        return;
+      }
+      const obs = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add(`is-visible`);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      blocks.forEach(b => obs.observe(b));
+    }
+
+    async function initApp() {
+      await loadPersistedState();
+      renderMapPins();
+      renderRegionDetail();
+      renderRegionsTable();
+      renderPricesChart();
+      updateCalculator();
+      renderLegalStep();
+      renderChecklist();
+      initScrollReveal();
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
